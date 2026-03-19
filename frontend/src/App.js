@@ -4,6 +4,7 @@ import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 import Dashboard from "./pages/Dashboard";
 import PostActivity from "./pages/PostActivity";
+import Chatbot from "./components/Chatbot";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="/post" element={<PostActivity />} />
         </Routes>
       </div>
+      <Chatbot />
     </div>
   );
 }
